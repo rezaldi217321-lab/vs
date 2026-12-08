@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gesture Filter Camera</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <video id="video" playsinline muted></video>
+  <canvas id="out"></canvas>
+  <div id="hud">
+    <div id="status">Memuat model tangan…</div>
+    <div id="hint">👎 Jempol ke bawah = hujan glitch &nbsp;·&nbsp; 🫶 Bentuk hati = hati melayang</div>
+  </div>
+  <div id="controls">
+    <button id="flip" title="Ganti kamera">🔄</button>
+    <button id="snap" title="Ambil foto"></button>
+    <button id="rec" title="Rekam video">⏺</button>
+  </div>
+  <div id="start">
+    <h1>Gesture Filter</h1>
+    <p>Kamera diproses di perangkatmu. Tidak ada video yang diunggah.</p>
+    <button id="go">Mulai Kamera</button>
+  </div>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
